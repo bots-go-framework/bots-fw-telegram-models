@@ -8,12 +8,12 @@ toolchain go1.27.5
 
 require (
 	github.com/bots-go-framework/bots-fw-store v0.14.2
-	github.com/strongo/strongoapp v0.31.76
+	github.com/strongo/strongoapp v0.31.77
 )
 
 require (
 	github.com/alexsergivan/transliterator v1.0.1 // indirect
 	github.com/strongo/random v0.0.3 // indirect
-	github.com/strongo/slice v0.3.16 // indirect
-	github.com/strongo/validation v0.0.19 // indirect
+	github.com/strongo/slice v0.3.17 // indirect
+	github.com/strongo/validation v0.0.20 // indirect
 )
